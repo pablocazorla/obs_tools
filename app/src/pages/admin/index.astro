@@ -1,0 +1,10 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Admin from "@/views/admin";
+---
+
+<Layout isAdmin>
+  <div class="fixed top-0 left-0 w-dvw h-dvh bg-gray-800 text-white">
+    <Admin client:load />
+  </div>
+</Layout>

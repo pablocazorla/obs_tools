@@ -1,0 +1,12 @@
+{
+  "name": "obs-tools",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix app\" \"npm start --prefix server\"",
+    "app": "npm run dev --prefix app",
+    "server": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

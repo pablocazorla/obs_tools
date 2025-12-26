@@ -1,0 +1,10 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import App from "@/views/app";
+---
+
+<Layout>
+  <div class="fixed top-0 left-0 w-dvw h-dvh overflow-hidden">
+    <App client:load />
+  </div>
+</Layout>
